@@ -8,8 +8,8 @@ Welcome!
 This site is for "Redistricting Workshop: Maps, Metrics, and the Gerrymandering ‘Game’" (WSP 140)
 taught by Alec Ramsay '81 (<script>document.write(['ar35','@','williams.edu'].join(''))</script>).
 
-* [Website](https://bit.ly/3SK4lfn) (this page)
-* [Syllabus](https://bit.ly/41acsC9)
+* This page @ [bit.ly/wsp-140-website](https://bit.ly/wsp-140-website)
+* Syllabus @ [bit.ly/wsp-140-syllabus](https://bit.ly/wsp-140-syllabus)
 * [Lessons](lessons/)
 * [Hands-on Tutorials](tutorials/)
 * [Guest Speakers](guests/)

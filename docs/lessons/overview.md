@@ -17,7 +17,7 @@ permalink: lessons/overview/
     * Projects
     * Reading (Optional)
     * Policies
-* Redistricting Puzzles @ [https://bit.ly/wsp-140-puzzles](https://bit.ly/wsp-140-puzzles)
+* Redistricting Puzzles @ [bit.ly/wsp-140-puzzles](https://bit.ly/wsp-140-puzzles)
 
 ---
 
