@@ -8,7 +8,7 @@ permalink: lessons/overview/
 * About Me
 * Confession of a Computer Scientist Working on Redistricting
 * Hands On: Gerrymandering
-* Course Overview -- Syllabus @ [https://bit.ly/41acsC9](https://bit.ly/41acsC9){:target="_blank" rel="noopener"}
+* Course Overview -- Syllabus @ [[bit.ly/wsp-140-syllabus](https://bit.ly/wsp-140-syllabus){:target="_blank" rel="noopener"}
     * Class Times & Location
     * Office Hours
     * Learning Objectives
